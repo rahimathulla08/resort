@@ -1,0 +1,165 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 
+ * Jolly Woods Resorts - Design System
+ * Nature-inspired resort theme: Forest greens, wood tones, warm gold accents
+ * All colors MUST be HSL format
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Primary: Deep Forest Green */
+    --primary: 152 45% 25%;
+    --primary-foreground: 45 30% 96%;
+
+    /* Secondary: Warm Wood Tone */
+    --secondary: 30 25% 88%;
+    --secondary-foreground: 30 30% 20%;
+
+    /* Background: Soft Cream */
+    --background: 45 30% 98%;
+    --foreground: 30 30% 15%;
+
+    /* Card: Clean White with warmth */
+    --card: 45 20% 99%;
+    --card-foreground: 30 30% 15%;
+
+    /* Popover */
+    --popover: 45 20% 99%;
+    --popover-foreground: 30 30% 15%;
+
+    /* Muted: Soft sage */
+    --muted: 150 15% 92%;
+    --muted-foreground: 150 10% 40%;
+
+    /* Accent: Warm Gold */
+    --accent: 38 70% 50%;
+    --accent-foreground: 38 90% 15%;
+
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Border & Input */
+    --border: 150 15% 85%;
+    --input: 150 15% 85%;
+    --ring: 152 45% 25%;
+
+    /* Radius */
+    --radius: 0.5rem;
+
+    /* Custom Resort Colors */
+    --forest: 152 45% 25%;
+    --forest-light: 152 35% 45%;
+    --forest-dark: 152 50% 15%;
+    --wood: 30 35% 40%;
+    --wood-light: 30 25% 70%;
+    --gold: 38 70% 50%;
+    --gold-light: 38 60% 70%;
+    --cream: 45 30% 96%;
+    --sage: 150 20% 85%;
+
+    /* Sidebar */
+    --sidebar-background: 152 45% 25%;
+    --sidebar-foreground: 45 30% 96%;
+    --sidebar-primary: 38 70% 50%;
+    --sidebar-primary-foreground: 38 90% 15%;
+    --sidebar-accent: 152 35% 35%;
+    --sidebar-accent-foreground: 45 30% 96%;
+    --sidebar-border: 152 40% 20%;
+    --sidebar-ring: 38 70% 50%;
+  }
+
+  .dark {
+    /* Dark mode: Deep forest night theme */
+    --primary: 152 35% 60%;
+    --primary-foreground: 152 50% 10%;
+
+    --secondary: 30 20% 25%;
+    --secondary-foreground: 30 20% 90%;
+
+    --background: 152 30% 8%;
+    --foreground: 45 20% 92%;
+
+    --card: 152 25% 12%;
+    --card-foreground: 45 20% 92%;
+
+    --popover: 152 25% 12%;
+    --popover-foreground: 45 20% 92%;
+
+    --muted: 152 20% 18%;
+    --muted-foreground: 150 15% 65%;
+
+    --accent: 38 60% 55%;
+    --accent-foreground: 38 90% 10%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 152 20% 20%;
+    --input: 152 20% 20%;
+    --ring: 152 35% 60%;
+
+    /* Custom Resort Colors - Dark Mode */
+    --forest: 152 35% 60%;
+    --forest-light: 152 30% 70%;
+    --forest-dark: 152 40% 40%;
+    --wood: 30 25% 55%;
+    --wood-light: 30 20% 70%;
+    --gold: 38 60% 55%;
+    --gold-light: 38 50% 65%;
+    --cream: 45 15% 15%;
+    --sage: 150 15% 25%;
+
+    --sidebar-background: 152 30% 8%;
+    --sidebar-foreground: 45 20% 92%;
+    --sidebar-primary: 38 60% 55%;
+    --sidebar-primary-foreground: 38 90% 10%;
+    --sidebar-accent: 152 25% 18%;
+    --sidebar-accent-foreground: 45 20% 92%;
+    --sidebar-border: 152 25% 15%;
+    --sidebar-ring: 38 60% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Lato', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+/* Custom Utility Classes */
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-body {
+    font-family: 'Lato', sans-serif;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-forest to-forest-light bg-clip-text text-transparent;
+  }
+
+  .bg-gradient-hero {
+    @apply bg-gradient-to-b from-forest-dark/90 via-forest/80 to-forest-light/70;
+  }
+
+  .bg-gradient-section {
+    @apply bg-gradient-to-br from-cream via-sage/30 to-cream;
+  }
+}
