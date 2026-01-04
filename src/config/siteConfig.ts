@@ -7,93 +7,101 @@
 
 export const siteConfig = {
   // Business Name
-  businessName: "Jolly Woods Resorts",
+  businessName: "Yaara Resorts",
 
   // Business Category
-  category: "3-Star Resort",
-  tagline: "Your Perfect Nature Escape",
+  category: "Premium Resort",
+  tagline: "Luxury Stays & Grand Celebrations",
 
-  // Logo - UPDATE THIS PATH when you have your logo
+  // Logo
   logoUrl: "logo.jpg",
 
   // Google Rating & Reviews
-  rating: 4.0,
-  totalReviews: 387,
+  rating: 4.9,
+  totalReviews: 155,
 
   // Address
   address: {
-    street: "1-1-175/3A, Tholkatta Village Rd",
-    area: "Tolkatta",
+    street: "PHCV+H5",
+    area: "Tuniki Bollaram",
     state: "Telangana",
-    pincode: "501504",
-    plusCode: "8625+XF Tolkatta, Telangana",
-    full: "1-1-175/3A, Tholkatta Village Rd, Tolkatta, Telangana 501504",
+    pincode: "502279",
+    plusCode: "PHCV+H5 Tuniki Bollaram, Telangana",
+    full: "PHCV+H5, Tuniki Bollaram, Telangana 502279",
   },
 
-  // Contact Details - UPDATE THESE with real values
+  // Contact Details
   contact: {
-    phone: "+91 80496 72570", // Placeholder - update with real number
-    wPno: "918049672570", // Placeholder - update with real WhatsApp number
-    whatsapp: "8049672570", // Placeholder - update with real number (no spaces)
-    email: "info@jollywoodsresorts.com", // Placeholder - update with real email
+    phone: "+91 99482 22619",
+    wPno: "919948222619",
+    whatsapp: "9948222619",
+    email: "info@yaararesorts.com", // can be updated if official email exists
   },
 
-  // Social Media Links - UPDATE THESE with real URLs
+  // Social Media Links
   social: {
     facebook: "",
     instagram: "",
-    google: "https://g.page/jollywoodsresorts",
+    google: "", // add Google business link if available
   },
 
-  // Google Maps Embed URL - UPDATE THIS with your actual embed URL
-  // Get this from: Google Maps > Share > Embed a map
-  googleMapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15237.09086050467!2d78.1895936871582!3d17.302386099999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcbc1f14669bd53%3A0x6809710eb6b9ea69!2sJolly%20Woods%20Resorts!5e0!3m2!1sen!2sin!4v1767445264173!5m2!1sen!2sin",
+  // Google Maps Embed URL
+  googleMapsEmbedUrl:
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3800.491687910372!2d78.59298296118158!3d17.72145700116806!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcc7f00273cc195%3A0xbc9c1a1609418f37!2sYaara%20Resorts!5e0!3m2!1sen!2sin!4v1767534205424!5m2!1sen!2sin",
 
   // Amenities List
   amenities: [
     {
       id: "wifi",
       title: "Free Wi-Fi",
-      description: "High-speed wireless internet throughout the resort",
+      description: "High-speed wireless internet across the property",
       icon: "Wifi",
     },
     {
+      id: "breakfast",
+      title: "Breakfast Available",
+      description: "Freshly prepared meals to start your day",
+      icon: "Coffee",
+    },
+    {
+      id: "parking",
+      title: "Free Parking",
+      description: "Spacious and secure on-site parking",
+      icon: "ParkingCircle",
+    },
+    {
       id: "pool",
-      title: "Outdoor Swimming Pool",
-      description: "Refreshing pool surrounded by natural greenery",
+      title: "Swimming Pool",
+      description: "Well-maintained pool for relaxation and fun",
       icon: "Waves",
     },
     {
       id: "ac",
       title: "Air-Conditioned Rooms",
-      description: "Climate-controlled comfort in every room",
+      description: "Comfortable climate-controlled rooms",
       icon: "Wind",
     },
     {
-      id: "pet",
-      title: "Pet-Friendly",
-      description: "Your furry friends are welcome here",
-      icon: "PawPrint",
-    },
-    {
-      id: "room-service",
-      title: "Room Service",
-      description: "24/7 in-room dining and assistance",
-      icon: "ConciergeBell",
-    },
-    {
-      id: "child",
-      title: "Child-Friendly",
-      description: "Safe spaces and activities for kids",
-      icon: "Baby",
+      id: "events",
+      title: "Events & Celebrations",
+      description: "Perfect venue for weddings, parties & get-togethers",
+      icon: "PartyPopper",
     },
   ],
 
   // SEO Meta Data
   seo: {
-    title: "Jolly Woods Resorts | 3-Star Resort in Telangana",
-    description: "Experience nature at Jolly Woods Resorts, a family-friendly 3-star resort near Hyderabad. Outdoor pool, pet-friendly, AC rooms & more. Book your escape today!",
-    keywords: "resort, hotel, Telangana, Hyderabad, family resort, pet friendly, swimming pool, nature resort",
+    title: "Yaara Resorts | Luxury Resort & Event Venue in Telangana",
+    description:
+      "Experience luxury stays and unforgettable celebrations at Yaara Resorts, Telangana. Rated 4.9★, perfect for weddings, events, family getaways & weekend stays.",
+    keywords:
+      "Yaara Resorts, luxury resort Telangana, wedding resort, event venue, farmhouse resort, family resort, pool resort",
+  },
+
+  // Check-in / Check-out
+  timings: {
+    checkIn: "1:00 PM",
+    checkOut: "11:00 AM",
   },
 };
 

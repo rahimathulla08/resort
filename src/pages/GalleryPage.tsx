@@ -4,12 +4,12 @@ import { SectionHeader, GalleryGrid } from "@/components/sections";
 import { siteConfig } from "@/config/siteConfig";
 
 const galleryImages = [
-  { id: "img1", src: "images/image-1.jpg", alt: "Resort Exterior" },
-  { id: "img2", src: "images/image-2.jpg", alt: "Resort Exterior" },
-  { id: "img3", src: "images/image-3.jpg", alt: "Resort opening view" },
-  { id: "img5", src: "images/image-4.jpg", alt: "Resort swimming pool" },
-  { id: "img6", src: "images/image-5.jpg", alt: "Resort pool view" },
-  { id: "img4", src: "images/image-6.jpg", alt: "Resort pool view" },
+  { id: "img1", src: "images/image-1.png", alt: "Resort Exterior" },
+  { id: "img2", src: "images/image-2.png", alt: "Resort Exterior" },
+  { id: "img3", src: "images/image-3.png", alt: "Resort opening view" },
+  { id: "img5", src: "images/image-4.png", alt: "Resort swimming pool" },
+  { id: "img6", src: "images/image-5.png", alt: "Resort pool view" },
+  { id: "img4", src: "images/image-6.png", alt: "Resort pool view" },
   { id: "img7", src: "images/image-7.png", alt: "Resort hut room" },
   { id: "img8", src: "images/image-8.png", alt: "Resort hut room" },
   { id: "img9", src: "images/image-9.png", alt: "Resort wooden hut" },

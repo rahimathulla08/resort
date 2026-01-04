@@ -21,7 +21,7 @@ export default function AmenitiesPage() {
         <div
           className="absolute inset-0 bg-cover bg-center opacity-20"
           style={{
-            backgroundImage: "url('/images/image-7.png')",
+            backgroundImage: "url('/images/image-4.png')",
           }}
         />
         <div className="container relative z-10 text-center">

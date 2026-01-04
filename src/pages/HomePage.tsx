@@ -36,20 +36,20 @@ export default function HomePage() {
               />
 
               <p className="text-base text-muted-foreground sm:text-lg">
-                Nestled in the serene landscapes of Telangana,{" "}
-                {siteConfig.businessName} offers a perfect escape from the hustle
-                and bustle of city life. Our family-friendly resort combines
-                natural beauty with modern comforts, creating unforgettable
-                experiences for guests of all ages.
+                Nestled in the peaceful surroundings of Telangana,{" "}
+                {siteConfig.businessName} is a premium resort destination designed for luxury
+                stays and grand celebrations. Surrounded by lush green lawns and open spaces,
+                the resort offers a perfect blend of natural beauty and modern comfort.
               </p>
 
               <p className="text-sm text-muted-foreground sm:text-base">
-                Whether you're looking for a peaceful weekend getaway, a fun
-                family vacation, or a memorable celebration, our dedicated team
-                ensures your stay is nothing short of exceptional. We're proud
-                to be pet-friendly, welcoming your furry companions to share in
-                the adventure.
+                Whether you’re planning a weekend escape, a family gathering, or a memorable
+                event such as weddings, haldi, sangeet, or birthday celebrations, our
+                attentive team ensures every detail is taken care of. With spacious rooms,
+                hygienic facilities, and a serene ambience, Yaara Resorts promises an
+                experience that’s both relaxing and unforgettable.
               </p>
+
 
               <div className="flex flex-wrap gap-4 pt-3 sm:gap-6 sm:pt-4">
                 <div className="flex items-center gap-2">
@@ -149,18 +149,18 @@ export default function HomePage() {
           <div className="grid gap-5 md:grid-cols-3">
             {[
               {
-                name: "Priya Sharma",
-                text: "Absolutely loved our stay! The rooms were clean, staff was friendly, and the pool was a hit with the kids. Perfect family getaway!",
+                name: "Vijaya Lakshmi",
+                text: "A beautiful resort perfect for weddings and family events. The property is fully furnished, very well maintained, and offers great space for celebrations like haldi, sangeet, and birthdays.",
                 rating: 5,
               },
               {
-                name: "Rajesh Kumar",
-                text: "Beautiful location surrounded by nature. We brought our dog along and they made him feel so welcome. Will definitely return!",
-                rating: 4,
+                name: "Uma Devi",
+                text: "One of the best resorts we’ve visited. Everything was taken care of perfectly — from cleanliness to hospitality. Rooms and washrooms were spotless and the overall experience was excellent.",
+                rating: 5,
               },
               {
-                name: "Anjali Reddy",
-                text: "Great value for money. The room service was excellent and the overall ambiance was very peaceful. Highly recommended for a weekend trip.",
+                name: "Vinay Kumar",
+                text: "Stayed here for multiple events including a bachelor party and sangeet. The lawn area is outstanding and ideal for large celebrations. Highly recommended for event stays.",
                 rating: 5,
               },
             ].map((review, i) => (

@@ -34,7 +34,7 @@ export default function ContactPage() {
         <div
           className="absolute inset-0 bg-cover bg-center opacity-20"
           style={{
-            backgroundImage: "url('images/image-3.jpg')",
+            backgroundImage: "url('images/image-3.png')",
           }}
         />
         <div className="container relative z-10 text-center">

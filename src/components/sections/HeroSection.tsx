@@ -6,10 +6,10 @@ import { siteConfig } from "@/config/siteConfig";
 
 export function HeroSection() {
   const images = [
-    "/images/image-10.png",
-    "/images/image-8.png",
+    "/images/image-1.png",
+    "/images/image-14.png",
+    "/images/image-13.png",
     "/images/image-9.png",
-    "/images/image-6.jpg",
   ];
 
   const [current, setCurrent] = useState(0);

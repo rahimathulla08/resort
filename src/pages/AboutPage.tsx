@@ -29,7 +29,7 @@ export default function AboutPage() {
         <div
           className="absolute inset-0 bg-cover bg-center opacity-20"
           style={{
-            backgroundImage: "url('images/image-8.png')",
+            backgroundImage: "url('images/image-14.png')",
           }}
         />
         <div className="container relative z-10 text-center">

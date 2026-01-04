@@ -76,7 +76,7 @@ export default function ReviewsPage() {
       <section className="relative bg-forest py-16 sm:py-20 md:py-32 text-primary-foreground">
         <div
           className="absolute inset-0 bg-cover bg-center opacity-20"
-          style={{ backgroundImage: "url('images/image-2.jpg')" }}
+          style={{ backgroundImage: "url('images/image-7.png')" }}
         />
         <div className="container relative z-10 text-center">
           <p className="mb-3 text-xs sm:text-sm font-medium uppercase tracking-wider text-gold">
@@ -113,10 +113,10 @@ export default function ReviewsPage() {
                 <Star
                   key={i}
                   className={`h-5 w-5 sm:h-6 sm:w-6 md:h-8 md:w-8 ${i < fullStars
-                      ? "fill-gold text-gold"
-                      : i === fullStars && hasHalfStar
-                        ? "fill-gold/50 text-gold"
-                        : "text-muted"
+                    ? "fill-gold text-gold"
+                    : i === fullStars && hasHalfStar
+                      ? "fill-gold/50 text-gold"
+                      : "text-muted"
                     }`}
                 />
               ))}
@@ -165,8 +165,8 @@ export default function ReviewsPage() {
                       <Star
                         key={i}
                         className={`h-3.5 w-3.5 sm:h-4 sm:w-4 ${i < review.rating
-                            ? "fill-gold text-gold"
-                            : "text-muted"
+                          ? "fill-gold text-gold"
+                          : "text-muted"
                           }`}
                       />
                     ))}
